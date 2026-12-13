@@ -24,7 +24,7 @@
 	"hero": {
 		"greeting": "Bonjour, je m'appelle",
 		"role": "Développeur Fullstack.",
-		"location": "Spécialisé sur les stacks TypeScript. Passionné de Web3.",
+		"location": "Spécialisé sur les stacks TypeScript et le Web3.",
 		"tag": {
 			"stack": "Stacks TypeScript",
 			"web3": "Web3",

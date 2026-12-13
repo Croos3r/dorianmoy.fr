@@ -1,6 +1,6 @@
 # Dorian Moy — Fullstack Developer
 
-> French Fullstack Developer. Proficient with TypeScript-based stacks. Web3 enthusiast.
+> French Fullstack Developer. Proficient with TypeScript-based stacks and Web3.
 
 - Website: https://dorianmoy.fr
 - Email: contact@dorianmoy.fr

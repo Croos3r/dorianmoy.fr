@@ -24,7 +24,7 @@
 	"hero": {
 		"greeting": "Hi, my name is",
 		"role": "French Fullstack Developer.",
-		"location": "Proficient with TypeScript-based stacks. Web3 enthusiast.",
+		"location": "Proficient with TypeScript-based stacks and Web3.",
 		"tag": {
 			"stack": "TypeScript stacks",
 			"web3": "Web3",
