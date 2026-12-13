@@ -29,6 +29,7 @@ const probeFailed = (u: string): Ref<boolean> => {
 	const cached = probeCache.get(u);
 	if (cached) return cached;
 	const failed = ref(false);
+	if (typeof Image === "undefined") return failed;
 	probeCache.set(u, failed);
 	const img = new Image();
 	img.decoding = "async";

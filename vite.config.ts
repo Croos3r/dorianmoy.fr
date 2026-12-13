@@ -52,7 +52,7 @@ function sitemap(): Plugin {
 }
 
 // https://vitejs.dev/config/
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [vue(), sitemap()],
   // Compile vue-i18n messages with JIT (AST interpretation) instead of the
   // default code-gen path, which evaluates messages via new Function() (eval).
@@ -63,15 +63,17 @@ export default defineConfig({
   define: {
     __INTLIFY_JIT_COMPILATION__: true,
   },
-  build: {
-    rollupOptions: {
-      output: {
-        // Split large, rarely-changing vendor deps into a separate chunk so
-        // they cache independently of app code and shrink the main bundle.
-        manualChunks: {
-          vendor: ['vue', 'vue-i18n', '@vercel/analytics'],
+  build: isSsrBuild
+    ? { copyPublicDir: false }
+    : {
+        rollupOptions: {
+          output: {
+            // Split large, rarely-changing vendor deps into a separate chunk so
+            // they cache independently of app code and shrink the main bundle.
+            manualChunks: {
+              vendor: ['vue', 'vue-i18n', '@vercel/analytics'],
+            },
+          },
         },
       },
-    },
-  },
-})
+}))

@@ -6,6 +6,7 @@ import SideBar, { type FileEntry } from "./components/SideBar.vue";
 import StatusBar from "./components/StatusBar.vue";
 import HeroSection from "./sections/HeroSection.vue";
 import AboutSection from "./sections/AboutSection.vue";
+import ExperienceSection from "./sections/ExperienceSection.vue";
 import StackSection from "./sections/StackSection.vue";
 import ProjectsSection from "./sections/ProjectsSection.vue";
 import ContactSection from "./sections/ContactSection.vue";
@@ -32,6 +33,7 @@ const { t } = useI18n();
 
 const files: FileEntry[] = [
 	{ id: "about", name: "about.md", type: "markdown" },
+	{ id: "experience", name: "experience.md", type: "markdown" },
 	{ id: "competencies", name: "stack.yaml", type: "yaml" },
 	{ id: "projects", name: "projects/", type: "dir" },
 	{ id: "contact", name: "contact.ts", type: "typescript" },
@@ -65,6 +67,7 @@ const activeFileTypeLabel = computed(() => FILE_TYPE_SHORT[activeFile.value.type
 const mainEl = ref<HTMLElement | null>(null);
 const sectionRefs: Record<string, HTMLElement | null> = {
 	about: null,
+	experience: null,
 	competencies: null,
 	projects: null,
 	contact: null,
@@ -119,8 +122,9 @@ const { mode } = useEditorKeys({
 			<main ref="mainEl" class="v2-main overflow-y-auto overflow-x-hidden">
 				<HeroSection />
 				<div :ref="setSectionRef('about')"><AboutSection /></div>
+				<div :ref="setSectionRef('experience')"><ExperienceSection /></div>
 				<div :ref="setSectionRef('competencies')"><StackSection /></div>
-				<div :ref="setSectionRef('projects')">
+				<div :ref="setSectionRef('projects')" data-section-id="projects">
 					<ProjectsSection @open-project="(p) => (modalProject = p)" />
 				</div>
 				<div :ref="setSectionRef('contact')"><ContactSection /></div>

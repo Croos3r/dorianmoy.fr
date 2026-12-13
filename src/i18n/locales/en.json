@@ -52,6 +52,43 @@
 			"learning": "learning"
 		}
 	},
+	"experience": {
+		"title": "Experience",
+		"current": "current",
+		"present": "present",
+		"kind": {
+			"fulltime": "Full-time",
+			"freelance": "Freelance",
+			"internship": "Internship",
+			"teaching": "Teaching"
+		},
+		"list": {
+			"balyo": {
+				"role": "Web Development Tools Engineer",
+				"company": "Balyo",
+				"location": "Arcueil, France",
+				"description": "Building web development tools at Balyo, a robotics company making autonomous vehicles and a SoftBank subsidiary."
+			},
+			"epitech-ape": {
+				"role": "Teaching Assistant (APE)",
+				"company": "Epitech",
+				"location": "Paris, France",
+				"description": "Supporting 1st to 3rd year students on their projects. The role became more technical in later missions."
+			},
+			"thales": {
+				"role": "Frontend Developer",
+				"company": "Thales LAS",
+				"location": "Massy, France",
+				"description": "Rewrite of a cross-cutting component shared across several company projects."
+			},
+			"freelance": {
+				"role": "Fullstack Developer",
+				"company": "Self-employed",
+				"location": "Remote",
+				"description": "Fullstack websites and applications for B2B and B2C clients, from Web2 to Web3."
+			}
+		}
+	},
 	"projects": {
 		"title": "Projects",
 		"seeMore": "See {n} more",
@@ -62,6 +99,12 @@
 			"empty": "No projects match {tech}."
 		},
 		"list": {
+			"student-repo-checker": {
+				"title": "Student repo checker",
+				"subtitle": "Epitech",
+				"description": "Automated checks on student GitHub repositories, with a plagiarism pipeline for C, C++, Python and Rust.",
+				"body": "Runs automated checks on each student GitHub repository: code search with ripgrep, git metadata and contributor activity. The checks run as background jobs with BullMQ and Redis, and results are stored in PostgreSQL. A plagiarism pipeline compares submissions with JPlag and MOSS for C, C++, Python and Rust. AdonisJS backend, React frontend."
+			},
 			"dorianmoy": {
 				"title": "dorianmoy.fr",
 				"subtitle": "",
@@ -172,9 +215,9 @@
 			},
 			"dj-track-organizer": {
 				"title": "dj-track-organizer",
-				"subtitle": "WIP",
+				"subtitle": "",
 				"description": "Dependency-free command-line tools, packaged as Claude skills, for keeping a music / DJ library tidy end to end.",
-				"body": "Four small CLI tools that run in sequence: normalize filenames to one consistent 'Artist - Title (Mix)' scheme, write the clean names back into the file tags for WAV/MP3/AIFF without re-encoding, relink the renamed files inside a Rekordbox collection while preserving cues, beatgrids and playlists, and move duplicates aside. Everything is dry-run by default with a rollback CSV, the Rekordbox step always backs up master.db before writing, and the dedup tool moves extras rather than deleting them. Each tool is a self-contained skill Claude triggers when you ask it to organise, tag, sync or dedup a library. A native desktop app wrapping the whole pipeline is in the works, so non-CLI users get the same workflow without a terminal."
+				"body": "Four small CLI tools that run in sequence: normalize filenames to one consistent 'Artist - Title (Mix)' scheme, write the clean names back into the file tags for WAV/MP3/AIFF without re-encoding, relink the renamed files inside a Rekordbox collection while preserving cues, beatgrids and playlists, and move duplicates aside. Everything is dry-run by default with a rollback CSV, the Rekordbox step always backs up master.db before writing, and the dedup tool moves extras rather than deleting them. Each tool is a self-contained skill Claude triggers when you ask it to organise, tag, sync or dedup a library."
 			}
 		}
 	},

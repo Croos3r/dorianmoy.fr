@@ -20,6 +20,13 @@
 		<meta content="/ms-icon-144x144.png" name="msapplication-TileImage">
 		<meta content="#c7a763" name="theme-color">
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script>
+      try {
+        var c = localStorage.getItem("themeChoice") || "system";
+        if (c === "dark" || (c === "system" && matchMedia("(prefers-color-scheme: dark)").matches))
+          document.documentElement.classList.add("dark");
+      } catch (e) {}
+    </script>
 
     <!-- Resource hints: warm connections for fonts and runtime icon CDN -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

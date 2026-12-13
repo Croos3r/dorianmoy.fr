@@ -10,7 +10,7 @@ const { t } = useI18n();
 <template>
 	<section class="px-12 py-16 @max-[440px]:px-4 @max-[820px]:px-6">
 		<div class="mb-6 font-mono text-xs font-medium leading-none text-dim">
-			<span class="text-gold">04</span> &nbsp;/&nbsp; contact.ts
+			<span class="text-gold">05</span> &nbsp;/&nbsp; contact.ts
 		</div>
 		<RevealOnScroll>
 			<h2 class="m-0 text-[36px] font-bold leading-snug text-fg">{{ t("contact.title") }}</h2>

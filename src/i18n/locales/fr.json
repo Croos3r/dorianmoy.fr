@@ -52,6 +52,43 @@
 			"learning": "apprends"
 		}
 	},
+	"experience": {
+		"title": "Expérience",
+		"current": "actuel",
+		"present": "aujourd'hui",
+		"kind": {
+			"fulltime": "CDI",
+			"freelance": "Freelance",
+			"internship": "Stage",
+			"teaching": "Enseignement"
+		},
+		"list": {
+			"balyo": {
+				"role": "Web Development Tools Engineer",
+				"company": "Balyo",
+				"location": "Arcueil, France",
+				"description": "Développement d'outils web chez Balyo, entreprise de robotique qui conçoit des véhicules autonomes, filiale de SoftBank."
+			},
+			"epitech-ape": {
+				"role": "Accompagnateur Pédagogique (APE)",
+				"company": "Epitech",
+				"location": "Paris, France",
+				"description": "Accompagnement des étudiants de 1re à 3e année sur leurs projets. Le rôle est devenu plus technique au fil des missions."
+			},
+			"thales": {
+				"role": "Développeur Frontend",
+				"company": "Thales LAS",
+				"location": "Massy, France",
+				"description": "Réécriture d'un composant transverse partagé entre plusieurs projets de l'entreprise."
+			},
+			"freelance": {
+				"role": "Développeur Fullstack",
+				"company": "Auto-entrepreneur",
+				"location": "À distance",
+				"description": "Sites et applications fullstack pour des clients B2B et B2C, du Web2 au Web3."
+			}
+		}
+	},
 	"projects": {
 		"title": "Projets",
 		"seeMore": "Voir {n} de plus",
@@ -62,6 +99,12 @@
 			"empty": "Aucun projet ne correspond à {tech}."
 		},
 		"list": {
+			"student-repo-checker": {
+				"title": "Analyseur de dépôts étudiants",
+				"subtitle": "Epitech",
+				"description": "Vérifications automatiques des dépôts GitHub des étudiants, avec une chaîne de détection de plagiat pour C, C++, Python et Rust.",
+				"body": "Lance des vérifications automatiques sur chaque dépôt GitHub étudiant : recherche dans le code avec ripgrep, métadonnées git et activité des contributeurs. Les vérifications tournent en tâches de fond avec BullMQ et Redis, et les résultats sont stockés dans PostgreSQL. Une chaîne de détection de plagiat compare les rendus avec JPlag et MOSS pour C, C++, Python et Rust. Backend AdonisJS, frontend React."
+			},
 			"dorianmoy": {
 				"title": "dorianmoy.fr",
 				"subtitle": "",
@@ -172,9 +215,9 @@
 			},
 			"dj-track-organizer": {
 				"title": "dj-track-organizer",
-				"subtitle": "WIP",
+				"subtitle": "",
 				"description": "Des outils en ligne de commande sans dépendance, packagés en skills Claude, pour garder une bibliothèque musicale / DJ propre de bout en bout.",
-				"body": "Quatre petits outils CLI qui s'enchaînent : normaliser les noms de fichiers vers un schéma 'Artist - Title (Mix)' cohérent, écrire les noms propres dans les tags des fichiers WAV/MP3/AIFF sans ré-encodage, relinker les fichiers renommés dans une collection Rekordbox en préservant cues, beatgrids et playlists, et mettre les doublons de côté. Tout est en dry-run par défaut avec un CSV de rollback, l'étape Rekordbox sauvegarde toujours master.db avant d'écrire, et le dedup déplace les doublons au lieu de les supprimer. Chaque outil est un skill autonome que Claude déclenche quand vous lui demandez d'organiser, tagger, synchroniser ou dédoublonner une bibliothèque. Une app desktop native encapsulant toute la pipeline est en préparation, pour que les utilisateurs non-CLI profitent du même workflow sans terminal."
+				"body": "Quatre petits outils CLI qui s'enchaînent : normaliser les noms de fichiers vers un schéma 'Artist - Title (Mix)' cohérent, écrire les noms propres dans les tags des fichiers WAV/MP3/AIFF sans ré-encodage, relinker les fichiers renommés dans une collection Rekordbox en préservant cues, beatgrids et playlists, et mettre les doublons de côté. Tout est en dry-run par défaut avec un CSV de rollback, l'étape Rekordbox sauvegarde toujours master.db avant d'écrire, et le dedup déplace les doublons au lieu de les supprimer. Chaque outil est un skill autonome que Claude déclenche quand vous lui demandez d'organiser, tagger, synchroniser ou dédoublonner une bibliothèque."
 			}
 		}
 	},

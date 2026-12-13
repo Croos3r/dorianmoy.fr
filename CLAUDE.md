@@ -11,7 +11,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Package manager is **Yarn**; Node is pinned to **22.22.2** (`.nvmrc`).
 
 - `yarn dev` — Vite dev server
-- `yarn build` — `vue-tsc` type-check **then** `vite build`. The type-check gates the build; a type error fails the build.
+- `yarn build` — `vue-tsc` type-check, `vite build`, then a pre-render step: an SSR build of `src/entry-server.ts` is rendered once (English) by `scripts/prerender.mjs` and injected into `dist/index.html` so crawlers get the content. The client still uses `createApp().mount()`, which replaces the pre-rendered markup (no hydration), so code reached at render time must not touch `window`/`document` outside `onMounted` or a guard.
 - `yarn preview` — serve the production build locally
 - `yarn lint` / `yarn lint:fix` — ESLint over `src/` (`.vue`, `.ts`)
 - `yarn format` / `yarn format:fix` — Prettier (check / write)
@@ -22,7 +22,7 @@ Tests use **Vitest** + jsdom. Pure logic is extracted into `src/lib/*.ts` and te
 ## Architecture
 
 ### Single-component orchestration
-`src/App.vue` is the application shell — it wires the sidebar file list, sections, and the two lazy modals together, but the stateful behaviour lives in `src/composables/`: `useEditorKeys` (Vim NORMAL/INSERT mode + motions + `:wq`/`:q!` ex-command state machine), `useScrollSpy` (IntersectionObserver + rAF-batched scroll), and `useBodyScrollLock` (ref-counted, shared by both modals). The five `src/sections/*.vue` render in a fixed scroll order inside `<main>`; navigation = smooth-scroll to a section, not routing. There is no Vue Router and no Pinia/Vuex.
+`src/App.vue` is the application shell — it wires the sidebar file list, sections, and the two lazy modals together, but the stateful behaviour lives in `src/composables/`: `useEditorKeys` (Vim NORMAL/INSERT mode + motions + `:wq`/`:q!` ex-command state machine), `useScrollSpy` (IntersectionObserver + rAF-batched scroll), and `useBodyScrollLock` (ref-counted, shared by both modals). The six `src/sections/*.vue` render in a fixed scroll order inside `<main>`; navigation = smooth-scroll to a section, not routing. There is no Vue Router and no Pinia/Vuex.
 
 ### Shared state = module-level refs (not provide/inject)
 Cross-component state lives in `src/lib/` as exported Vue `ref`s with setter functions, imported directly wherever needed:

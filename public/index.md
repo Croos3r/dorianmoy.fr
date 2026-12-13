@@ -15,6 +15,24 @@ I am mostly proficient with TypeScript-based stacks but I can also work with C/C
 
 Lastly, if you cannot find me in front of my desk, I am probably in the nearest EDM festival or club dancing Hakken.
 
+## Experience
+
+### Web Development Tools Engineer at Balyo (Sep 2026 to present, current)
+
+Arcueil, France. Full-time. Building web development tools at Balyo, a robotics company making autonomous vehicles and a SoftBank subsidiary.
+
+### Teaching Assistant (APE) at Epitech (Aug 2025 to Aug 2026)
+
+Paris, France. Supporting 1st to 3rd year students on their projects. The role became more technical in later missions.
+
+### Frontend Developer at Thales LAS (Feb 2024 to Jun 2024)
+
+Massy, France. Internship. Rewrite of a cross-cutting component shared across several company projects.
+
+### Fullstack Developer, self-employed (2019 to present)
+
+Remote. Freelance. Fullstack websites and applications for B2B and B2C clients, from Web2 to Web3.
+
 ## Competencies
 
 ### Languages
@@ -55,6 +73,14 @@ Lastly, if you cannot find me in front of my desk, I am probably in the nearest 
 
 ## Projects
 
+### Student repo checker — Epitech (2026)
+
+Automated checks on student GitHub repositories, with a plagiarism pipeline for C, C++, Python and Rust.
+
+Runs automated checks on each student GitHub repository: code search with ripgrep, git metadata and contributor activity. The checks run as background jobs with BullMQ and Redis, and results are stored in PostgreSQL. A plagiarism pipeline compares submissions with JPlag and MOSS for C, C++, Python and Rust. AdonisJS backend, React frontend.
+
+- Stack: Adonis, React, BullMQ, Redis, Postgres, JPlag, MOSS
+
 ### remcontrol (2026)
 
 A Rust server on your PC plus a React Native app that turns your phone into a secure trackpad and keyboard over the LAN.
@@ -64,11 +90,11 @@ The phone acts as a trackpad and keyboard; a Rust WebSocket server on the PC inj
 - Stack: Rust, React-Native, WebSocket, Bluetooth, Claude Code, opencode
 - Link: https://github.com/Croos3r/remcontrol
 
-### dj-track-organizer — WIP (2026)
+### dj-track-organizer (2026)
 
 Dependency-free command-line tools, packaged as Claude skills, for keeping a music / DJ library tidy end to end.
 
-Four small CLI tools that run in sequence: normalize filenames to one consistent 'Artist - Title (Mix)' scheme, write the clean names back into the file tags for WAV/MP3/AIFF without re-encoding, relink the renamed files inside a Rekordbox collection while preserving cues, beatgrids and playlists, and move duplicates aside. Everything is dry-run by default with a rollback CSV, the Rekordbox step always backs up master.db before writing, and the dedup tool moves extras rather than deleting them. Each tool is a self-contained skill Claude triggers when you ask it to organise, tag, sync or dedup a library. A native desktop app wrapping the whole pipeline is in the works, so non-CLI users get the same workflow without a terminal.
+Four small CLI tools that run in sequence: normalize filenames to one consistent 'Artist - Title (Mix)' scheme, write the clean names back into the file tags for WAV/MP3/AIFF without re-encoding, relink the renamed files inside a Rekordbox collection while preserving cues, beatgrids and playlists, and move duplicates aside. Everything is dry-run by default with a rollback CSV, the Rekordbox step always backs up master.db before writing, and the dedup tool moves extras rather than deleting them. Each tool is a self-contained skill Claude triggers when you ask it to organise, tag, sync or dedup a library.
 
 - Stack: Python, Rekordbox, Claude Code
 - Link: https://github.com/Croos3r/dj-track-organizer

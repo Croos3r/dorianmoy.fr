@@ -64,7 +64,7 @@ const onBlur = () => setTimeout(() => (open_.value = false), 120);
 <template>
 	<section class="border-b border-border px-12 py-16 @max-[440px]:px-4 @max-[820px]:px-6">
 		<div class="mb-6 font-mono text-xs font-medium leading-none text-dim">
-			<span class="text-gold">03</span> &nbsp;/&nbsp; projects/
+			<span class="text-gold">04</span> &nbsp;/&nbsp; projects/
 		</div>
 		<RevealOnScroll>
 			<h2 class="m-0 text-[36px] font-bold leading-snug text-fg">{{ t("projects.title") }}</h2>
