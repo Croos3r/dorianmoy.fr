@@ -3,9 +3,9 @@
 
 # Default rules for all crawlers and agents
 # Content usage preferences (https://contentsignals.org/): crawlable and
-# indexable for search, but not for AI training or AI answer input.
+# indexable for search and usable as AI answer input, but not for AI training.
 User-agent: *
-Content-Signal: ai-train=no, search=yes, ai-input=no
+Content-Signal: ai-train=no, search=yes, ai-input=yes
 Allow: /
 Disallow: /dj
 
