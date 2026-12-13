@@ -31,6 +31,12 @@ Paris, France. Supporting 1st to 3rd year students on their projects. The role b
 
 Massy, France. Internship. Rewrite of a cross-cutting component shared across several company projects.
 
+### Fullstack Developer at Zozio (Jul 2022 to Dec 2022)
+
+Paris, France. Internship. Second version of the web interface and new backend features for the main product.
+
+- Stack: TypeScript, React, Express, Python, Redis, MongoDB, MySQL
+
 ### Fullstack Developer, self-employed (2019 to present)
 
 Remote. Freelance. Fullstack websites and applications for B2B and B2C clients, from Web2 to Web3.

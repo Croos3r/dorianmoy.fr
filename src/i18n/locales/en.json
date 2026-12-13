@@ -81,6 +81,12 @@
 				"location": "Massy, France",
 				"description": "Rewrite of a cross-cutting component shared across several company projects."
 			},
+			"zozio": {
+				"role": "Fullstack Developer",
+				"company": "Zozio",
+				"location": "Paris, France",
+				"description": "Second version of the web interface and new backend features for the main product."
+			},
 			"freelance": {
 				"role": "Fullstack Developer",
 				"company": "Self-employed",

@@ -81,6 +81,12 @@
 				"location": "Massy, France",
 				"description": "Réécriture d'un composant transverse partagé entre plusieurs projets de l'entreprise."
 			},
+			"zozio": {
+				"role": "Développeur Fullstack",
+				"company": "Zozio",
+				"location": "Paris, France",
+				"description": "Deuxième version de l'interface web et nouvelles fonctionnalités backend pour le produit principal."
+			},
 			"freelance": {
 				"role": "Développeur Fullstack",
 				"company": "Auto-entrepreneur",

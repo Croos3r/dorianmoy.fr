@@ -118,6 +118,13 @@ export const PORTFOLIO = {
 		},
 		{ id: "epitech-ape", kind: "teaching", start: "2025-08", end: "2026-08", stack: [] },
 		{ id: "thales", kind: "internship", start: "2024-02", end: "2024-06", stack: ["React", "TypeScript"] },
+		{
+			id: "zozio",
+			kind: "internship",
+			start: "2022-07",
+			end: "2022-12",
+			stack: ["TypeScript", "React", "Express", "Python", "Redis", "MongoDB", "MySQL"],
+		},
 		{ id: "freelance", kind: "freelance", start: "2019", stack: ["TypeScript", "React", "Vue", "Rust", "NestJS"] },
 	] satisfies Experience[],
 	projects: [
