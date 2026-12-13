@@ -21,6 +21,8 @@ Lastly, if you cannot find me in front of my desk, I am probably in the nearest 
 
 Arcueil, France. Full-time. Building web development tools at Balyo, a robotics company making autonomous vehicles and a SoftBank subsidiary.
 
+- Stack: TypeScript, Deno, Hono, React, Postgres, GitLab, Rust
+
 ### Teaching Assistant (APE) at Epitech (Aug 2025 to Aug 2026)
 
 Paris, France. Supporting 1st to 3rd year students on their projects. The role became more technical in later missions.

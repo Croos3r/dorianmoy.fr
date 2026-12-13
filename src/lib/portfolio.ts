@@ -109,7 +109,13 @@ export const PORTFOLIO = {
 		},
 	] satisfies Competency[],
 	experience: [
-		{ id: "balyo", kind: "fulltime", start: "2026-09", current: true, stack: [] },
+		{
+			id: "balyo",
+			kind: "fulltime",
+			start: "2026-09",
+			current: true,
+			stack: ["TypeScript", "Deno", "Hono", "React", "Postgres", "GitLab", "Rust"],
+		},
 		{ id: "epitech-ape", kind: "teaching", start: "2025-08", end: "2026-08", stack: [] },
 		{ id: "thales", kind: "internship", start: "2024-02", end: "2024-06", stack: ["React", "TypeScript"] },
 		{ id: "freelance", kind: "freelance", start: "2019", stack: ["TypeScript", "React", "Vue", "Rust", "NestJS"] },
