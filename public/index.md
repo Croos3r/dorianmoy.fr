@@ -19,7 +19,7 @@ Lastly, if you cannot find me in front of my desk, I am probably in the nearest 
 
 ### Web Development Tools Engineer at Balyo (Sep 2026 to present, current)
 
-Arcueil, France. Full-time. Building web development tools at Balyo, a robotics company making autonomous vehicles and a SoftBank subsidiary.
+Arcueil, France. Full-time. Development of an ecosystem of complex internal tools for teams from sales to operations, from project specification generators to project follow-up.
 
 - Stack: TypeScript, Deno, Hono, React, Postgres, GitLab, Rust
 
