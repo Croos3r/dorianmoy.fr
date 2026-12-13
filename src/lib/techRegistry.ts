@@ -43,6 +43,7 @@ export const TECH_REGISTRY = {
 	BullMQ: { slug: "", hex: "e0234e", mono: "BQ", home: "https://bullmq.io" },
 	JPlag: { slug: "", hex: "4a6da7", mono: "JP", home: "https://github.com/jplag/JPlag" },
 	MOSS: { slug: "", hex: "8c1515", mono: "MS", home: "https://theory.stanford.edu/~aiken/moss/" },
+	"GitHub API": { slug: "github", hex: "181717", mono: "GH", home: "https://docs.github.com/rest" },
 	gRPC: { slug: "", hex: "244c5a", mono: "gR", home: "https://grpc.io" },
 	Solidity: { slug: "solidity", hex: "363636", mono: "Sl", home: "https://soliditylang.org" },
 	thirdweb: { slug: "thirdweb", hex: "f213a4", mono: "tw", home: "https://thirdweb.com" },

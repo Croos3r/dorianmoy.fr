@@ -100,10 +100,10 @@
 		},
 		"list": {
 			"student-repo-checker": {
-				"title": "Analyseur de dépôts étudiants",
+				"title": "Student Repo Checker",
 				"subtitle": "Epitech",
-				"description": "Vérifications automatiques des dépôts GitHub des étudiants, avec une chaîne de détection de plagiat pour C, C++, Python et Rust.",
-				"body": "Lance des vérifications automatiques sur chaque dépôt GitHub étudiant : recherche dans le code avec ripgrep, métadonnées git et activité des contributeurs. Les vérifications tournent en tâches de fond avec BullMQ et Redis, et les résultats sont stockés dans PostgreSQL. Une chaîne de détection de plagiat compare les rendus avec JPlag et MOSS pour C, C++, Python et Rust. Backend AdonisJS, frontend React."
+				"description": "Vérification automatique et détection de plagiat pour les dépôts GitHub d'étudiants.",
+				"body": "Une plateforme qui vérifie automatiquement les projets étudiants. Elle analyse chaque dépôt avec ripgrep et les métadonnées git pour contrôler le respect des consignes, et étudie l'activité des contributeurs avec git log, git blame et l'API GitHub. Un pipeline de détection de plagiat compare les rendus avec JPlag, complété par MOSS, pour le C, le C++, le Python et le Rust. Les vérifications tournent en tâches de fond dans une file d'attente, ce qui permet de traiter des promotions entières en parallèle. Elle a analysé plus de 15 000 dépôts avec 15 règles, de l'historique git jusqu'au code lui-même. Seul développeur, de la conception au déploiement."
 			},
 			"dorianmoy": {
 				"title": "dorianmoy.fr",

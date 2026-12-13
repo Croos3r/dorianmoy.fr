@@ -119,7 +119,7 @@ export const PORTFOLIO = {
 			id: "student-repo-checker",
 			index: "01",
 			year: "2026",
-			stack: ["Adonis", "React", "BullMQ", "Redis", "Postgres", "JPlag", "MOSS"],
+			stack: ["Adonis", "React", "TypeScript", "BullMQ", "Redis", "Postgres", "JPlag", "MOSS", "GitHub API"],
 		},
 		{
 			id: "remcontrol",

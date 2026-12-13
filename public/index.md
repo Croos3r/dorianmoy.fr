@@ -73,13 +73,13 @@ Remote. Freelance. Fullstack websites and applications for B2B and B2C clients, 
 
 ## Projects
 
-### Student repo checker — Epitech (2026)
+### Student Repo Checker — Epitech (2026)
 
-Automated checks on student GitHub repositories, with a plagiarism pipeline for C, C++, Python and Rust.
+Automated checking and plagiarism detection for student GitHub repositories.
 
-Runs automated checks on each student GitHub repository: code search with ripgrep, git metadata and contributor activity. The checks run as background jobs with BullMQ and Redis, and results are stored in PostgreSQL. A plagiarism pipeline compares submissions with JPlag and MOSS for C, C++, Python and Rust. AdonisJS backend, React frontend.
+A platform that checks student projects automatically. It scans each repository with ripgrep and the git metadata to verify project rules, and analyzes contributor activity with git log, git blame and the GitHub API. A plagiarism pipeline compares submissions with JPlag, with MOSS as a complement, for C, C++, Python and Rust. Checks run as background jobs in a queue, so whole classes can be processed at the same time. It has scanned more than 15,000 repositories against 15 rules, from git history to the actual codebase. Sole developer, from design to deployment.
 
-- Stack: Adonis, React, BullMQ, Redis, Postgres, JPlag, MOSS
+- Stack: Adonis, React, TypeScript, BullMQ, Redis, Postgres, JPlag, MOSS, GitHub API
 
 ### remcontrol (2026)
 
