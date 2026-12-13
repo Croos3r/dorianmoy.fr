@@ -87,7 +87,7 @@ Automated checking and plagiarism detection for student GitHub repositories.
 
 A platform that checks student projects automatically. It scans each repository with ripgrep and the git metadata to verify project rules, and analyzes contributor activity with git log, git blame and the GitHub API. A plagiarism pipeline compares submissions with JPlag, with MOSS as a complement, for C, C++, Python and Rust. Checks run as background jobs in a queue, so whole classes can be processed at the same time. It has scanned more than 15,000 repositories against 15 rules, from git history to the actual codebase. Sole developer, from design to deployment.
 
-- Stack: Adonis, React, TypeScript, BullMQ, Redis, Postgres, JPlag, MOSS, GitHub API
+- Stack: Adonis, React, TypeScript, BullMQ, Redis, Postgres, JPlag, MOSS, GitHub API, Claude Code, opencode
 
 ### remcontrol (2026)
 
