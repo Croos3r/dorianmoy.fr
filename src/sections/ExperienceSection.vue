@@ -29,13 +29,6 @@ const { t, locale } = useI18n();
 							class="mb-1 flex flex-wrap items-baseline gap-2.5 text-[22px] font-semibold leading-snug text-fg @max-[640px]:text-[17px]"
 						>
 							<span>{{ t(experienceText(item, "role")) }}</span>
-							<span
-								v-if="item.current"
-								class="inline-flex items-center gap-1.5 font-mono text-[10px] font-medium uppercase leading-none tracking-wider text-tag-daily"
-							>
-								<span class="h-[5px] w-[5px] rounded-full bg-tag-daily" />
-								{{ t("experience.current") }}
-							</span>
 						</div>
 						<div class="mb-2 font-mono text-xs font-medium leading-snug text-dim">
 							<span class="text-gold">{{ t(experienceText(item, "company")) }}</span>

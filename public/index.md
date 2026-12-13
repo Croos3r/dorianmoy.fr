@@ -17,7 +17,7 @@ Lastly, if you cannot find me in front of my desk, I am probably in the nearest 
 
 ## Experience
 
-### Web Development Tools Engineer at Balyo (Sep 2026 to present, current)
+### Web Development Tools Engineer at Balyo (Sep 2026 to present)
 
 Arcueil, France. Full-time. Development of an ecosystem of complex internal tools for teams from sales to operations, from project specification generators to project follow-up.
 

@@ -54,7 +54,6 @@
 	},
 	"experience": {
 		"title": "Experience",
-		"current": "current",
 		"present": "present",
 		"kind": {
 			"fulltime": "Full-time",

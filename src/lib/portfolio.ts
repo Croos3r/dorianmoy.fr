@@ -32,7 +32,6 @@ export type Experience = {
 	kind: "fulltime" | "freelance" | "internship" | "teaching";
 	start: string;
 	end?: string;
-	current?: boolean;
 	stack: TechName[];
 };
 
@@ -113,7 +112,6 @@ export const PORTFOLIO = {
 			id: "balyo",
 			kind: "fulltime",
 			start: "2026-09",
-			current: true,
 			stack: ["TypeScript", "Deno", "Hono", "React", "Postgres", "GitLab", "Rust"],
 		},
 		{ id: "epitech-ape", kind: "teaching", start: "2025-08", end: "2026-08", stack: [] },
