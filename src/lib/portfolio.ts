@@ -61,7 +61,7 @@ export const PORTFOLIO = {
 			items: [
 				{ name: "React", tag: "daily" },
 				{ name: "Vue", tag: "shipped" },
-				{ name: "Next.js", tag: "shipped" },
+				{ name: "Next.js", tag: "daily" },
 				{ name: "React-Native", tag: "shipped" },
 				{ name: "Tailwind", tag: "daily" },
 				{ name: "Leptos", tag: "learning" },
@@ -73,7 +73,7 @@ export const PORTFOLIO = {
 			icon: "tools",
 			items: [
 				{ name: "NestJS", tag: "shipped" },
-				{ name: "Adonis", tag: "daily" },
+				{ name: "Hono", tag: "daily" },
 				{ name: "Postgres", tag: "daily" },
 				{ name: "MySQL", tag: "shipped" },
 				{ name: "MongoDB", tag: "shipped" },
@@ -91,7 +91,7 @@ export const PORTFOLIO = {
 				{ name: "Claude Code", tag: "daily" },
 				{ name: "opencode", tag: "daily" },
 				{ name: "Jenkins", tag: "shipped" },
-				{ name: "Dokploy", tag: "learning" },
+				{ name: "Dokploy", tag: "daily" },
 			],
 		},
 	] satisfies Competency[],

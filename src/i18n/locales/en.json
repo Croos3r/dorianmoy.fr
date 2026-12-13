@@ -33,10 +33,9 @@
 	},
 	"about": {
 		"title": "About me",
-		"p1": "Hello, I am Dorian <strong>\"Crooser\"</strong> Moy, a junior french Fullstack Developer, 5th year Student and Teacher at the parisian Epitech's campus.",
+		"p1": "Hello, I am Dorian <strong>\"Crooser\"</strong> Moy, a junior french Fullstack Developer, Epitech graduate (Software Engineering Expert, Master, August 2026) and former Teaching Assistant at the parisian campus.",
 		"p2": "I am mostly proficient with <strong>TypeScript-based</strong> stacks but I can also work with C/C++, Python, Java and Rust.",
-		"p3": "My year goals are to learn more about <strong>Web3</strong> and <strong>Offensive Cybersecurity</strong> which are two fields I am passionate about.",
-		"p4": "Lastly, if you cannot find me in front of my desk, I am probably in the nearest EDM festival or club dancing <strong>Hakken</strong>."
+		"p3": "Lastly, if you cannot find me in front of my desk, I am probably in the nearest EDM festival or club dancing <strong>Hakken</strong>."
 	},
 	"stack": {
 		"title": "Competencies",

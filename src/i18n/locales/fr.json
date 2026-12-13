@@ -33,10 +33,9 @@
 	},
 	"about": {
 		"title": "À propos",
-		"p1": "Bonjour, je suis Dorian <strong>\"Crooser\"</strong> Moy, développeur Fullstack Junior, étudiant en 5ème année et enseignant sur le campus parisien d'Epitech.",
+		"p1": "Bonjour, je suis Dorian <strong>\"Crooser\"</strong> Moy, développeur Fullstack Junior, diplômé d'Epitech (Expert en Informatique et Systèmes d'Information, Master, août 2026) et ancien assistant pédagogique sur le campus parisien.",
 		"p2": "Je suis principalement spécialisé sur les stacks <strong>basées sur TypeScript</strong> mais je peux aussi travailler avec C/C++, Python, Java et Rust.",
-		"p3": "Mes objectifs de l'année sont d'apprendre davantage sur le <strong>Web3</strong> et la <strong>Cybersécurité Offensive</strong> qui sont deux domaines qui me passionnent.",
-		"p4": "Enfin, si vous ne me trouvez pas devant mon bureau, je suis probablement dans le festival EDM ou club le plus proche en train de danser le <strong>Hakken</strong>."
+		"p3": "Enfin, si vous ne me trouvez pas devant mon bureau, je suis probablement dans le festival EDM ou club le plus proche en train de danser le <strong>Hakken</strong>."
 	},
 	"stack": {
 		"title": "Compétences",

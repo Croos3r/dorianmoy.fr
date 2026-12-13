@@ -23,7 +23,7 @@ const { t } = useI18n();
 				</RevealOnScroll>
 				<div class="mt-8">
 					<RevealOnScroll
-						v-for="(p, i) in [t('about.p1'), t('about.p2'), t('about.p3'), t('about.p4')]"
+						v-for="(p, i) in [t('about.p1'), t('about.p2'), t('about.p3')]"
 						:key="i"
 						:delay="i * 80"
 					>

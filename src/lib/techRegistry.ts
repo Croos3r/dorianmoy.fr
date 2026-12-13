@@ -39,6 +39,7 @@ export const TECH_REGISTRY = {
 	Postgres: { slug: "postgresql", hex: "4169e1", mono: "Pg", home: "https://www.postgresql.org" },
 	MySQL: { slug: "mysql", hex: "4479a1", mono: "My", home: "https://www.mysql.com" },
 	Adonis: { slug: "adonisjs", hex: "5a45ff", mono: "Ad", home: "https://adonisjs.com" },
+	Hono: { slug: "", hex: "e36002", mono: "Hn", home: "https://hono.dev" },
 	gRPC: { slug: "", hex: "244c5a", mono: "gR", home: "https://grpc.io" },
 	Solidity: { slug: "solidity", hex: "363636", mono: "Sl", home: "https://soliditylang.org" },
 	thirdweb: { slug: "thirdweb", hex: "f213a4", mono: "tw", home: "https://thirdweb.com" },

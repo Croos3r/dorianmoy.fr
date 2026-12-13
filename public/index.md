@@ -9,11 +9,9 @@
 
 ## About me
 
-Hello, I am Dorian "Crooser" Moy, a junior french Fullstack Developer, 5th year Student and Teacher at the parisian Epitech's campus.
+Hello, I am Dorian "Crooser" Moy, a junior french Fullstack Developer, Epitech graduate (Software Engineering Expert, Master, August 2026) and former Teaching Assistant at the parisian campus.
 
 I am mostly proficient with TypeScript-based stacks but I can also work with C/C++, Python, Java and Rust.
-
-My year goals are to learn more about Web3 and Offensive Cybersecurity which are two fields I am passionate about.
 
 Lastly, if you cannot find me in front of my desk, I am probably in the nearest EDM festival or club dancing Hakken.
 
@@ -31,7 +29,7 @@ Lastly, if you cannot find me in front of my desk, I am probably in the nearest 
 ### Frontend
 - React — daily
 - Vue — shipped
-- Next.js — shipped
+- Next.js — daily
 - React-Native — shipped
 - Tailwind — daily
 - Leptos — learning
@@ -39,7 +37,7 @@ Lastly, if you cannot find me in front of my desk, I am probably in the nearest 
 
 ### Backend
 - NestJS — shipped
-- Adonis — daily
+- Hono — daily
 - Postgres — daily
 - MySQL — shipped
 - MongoDB — shipped
@@ -52,7 +50,7 @@ Lastly, if you cannot find me in front of my desk, I am probably in the nearest 
 - Linux — daily
 - Claude Code — daily
 - Jenkins — shipped
-- Dokploy — learning
+- Dokploy — daily
 
 ## Projects
 
