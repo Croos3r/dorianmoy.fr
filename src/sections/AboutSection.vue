@@ -22,11 +22,7 @@ const { t } = useI18n();
 					<h2 class="m-0 text-[36px] font-bold leading-snug text-fg">{{ t("about.title") }}</h2>
 				</RevealOnScroll>
 				<div class="mt-8">
-					<RevealOnScroll
-						v-for="(p, i) in [t('about.p1'), t('about.p2'), t('about.p3')]"
-						:key="i"
-						:delay="i * 80"
-					>
+					<RevealOnScroll v-for="(p, i) in [t('about.p1'), t('about.p2'), t('about.p3')]" :key="i" :delay="i * 80">
 						<p class="text-lg font-normal leading-relaxed text-fg/90" :class="i ? 'mt-4' : 'mt-0'">
 							<RichText :text="p" />
 						</p>

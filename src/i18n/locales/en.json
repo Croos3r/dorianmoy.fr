@@ -23,17 +23,17 @@
 	},
 	"hero": {
 		"greeting": "Hi, my name is",
-		"role": "Junior French Fullstack Developer.",
-		"location": "Proficient with TypeScript-based stacks. Web3 and Cybersecurity enthusiast.",
+		"role": "French Fullstack Developer.",
+		"location": "Proficient with TypeScript-based stacks. Web3 enthusiast.",
 		"tag": {
-			"openToWork": "TypeScript stacks",
-			"years": "Web3",
-			"learning": "Cybersecurity"
+			"stack": "TypeScript stacks",
+			"web3": "Web3",
+			"tooling": "Dev tooling"
 		}
 	},
 	"about": {
 		"title": "About me",
-		"p1": "Hello, I am Dorian <strong>\"Crooser\"</strong> Moy, a junior french Fullstack Developer, Epitech graduate (Software Engineering Expert, Master, August 2026) and former Teaching Assistant at the parisian campus.",
+		"p1": "Hello, I am Dorian <strong>\"Crooser\"</strong> Moy, a french Fullstack Developer. I currently work as Web Development Tools Engineer at <strong>Balyo</strong>, and I graduated from Epitech (Master, August 2026), where I was also a Teaching Assistant.",
 		"p2": "I am mostly proficient with <strong>TypeScript-based</strong> stacks but I can also work with C/C++, Python, Java and Rust.",
 		"p3": "Lastly, if you cannot find me in front of my desk, I am probably in the nearest EDM festival or club dancing <strong>Hakken</strong>."
 	},

@@ -1,6 +1,6 @@
 # Dorian Moy — Fullstack Developer
 
-> Junior French Fullstack Developer. Proficient with TypeScript-based stacks. Web3 and Cybersecurity enthusiast.
+> French Fullstack Developer. Proficient with TypeScript-based stacks. Web3 enthusiast.
 
 - Website: https://dorianmoy.fr
 - Email: contact@dorianmoy.fr
@@ -9,7 +9,7 @@
 
 ## About me
 
-Hello, I am Dorian "Crooser" Moy, a junior french Fullstack Developer, Epitech graduate (Software Engineering Expert, Master, August 2026) and former Teaching Assistant at the parisian campus.
+Hello, I am Dorian "Crooser" Moy, a french Fullstack Developer. I currently work as Web Development Tools Engineer at Balyo, and I graduated from Epitech (Master, August 2026), where I was also a Teaching Assistant.
 
 I am mostly proficient with TypeScript-based stacks but I can also work with C/C++, Python, Java and Rust.
 
@@ -49,10 +49,29 @@ Lastly, if you cannot find me in front of my desk, I am probably in the nearest 
 - Git — daily
 - Linux — daily
 - Claude Code — daily
+- opencode — daily
 - Jenkins — shipped
 - Dokploy — daily
 
 ## Projects
+
+### remcontrol (2026)
+
+A Rust server on your PC plus a React Native app that turns your phone into a secure trackpad and keyboard over the LAN.
+
+The phone acts as a trackpad and keyboard; a Rust WebSocket server on the PC injects the input events on Linux/X11 and Windows. Connect by scanning a QR code, picking the server from the mDNS list, or entering the details manually. One-finger pan moves the pointer, taps click, two-finger gestures scroll and right-click, and a bottom toolbar exposes the keyboard, arrow keys and speed presets. Every connection runs a PSK-ECDH handshake that derives ChaCha20-Poly1305 session keys from the pairing token, so all input traffic is encrypted and replay-protected, and the token lives in the OS keychain rather than plain app storage.
+
+- Stack: Rust, React-Native, WebSocket, Bluetooth, Claude Code, opencode
+- Link: https://github.com/Croos3r/remcontrol
+
+### dj-track-organizer — WIP (2026)
+
+Dependency-free command-line tools, packaged as Claude skills, for keeping a music / DJ library tidy end to end.
+
+Four small CLI tools that run in sequence: normalize filenames to one consistent 'Artist - Title (Mix)' scheme, write the clean names back into the file tags for WAV/MP3/AIFF without re-encoding, relink the renamed files inside a Rekordbox collection while preserving cues, beatgrids and playlists, and move duplicates aside. Everything is dry-run by default with a rollback CSV, the Rekordbox step always backs up master.db before writing, and the dedup tool moves extras rather than deleting them. Each tool is a self-contained skill Claude triggers when you ask it to organise, tag, sync or dedup a library. A native desktop app wrapping the whole pipeline is in the works, so non-CLI users get the same workflow without a terminal.
+
+- Stack: Python, Rekordbox, Claude Code
+- Link: https://github.com/Croos3r/dj-track-organizer
 
 ### dorianmoy.fr (2026)
 
@@ -146,7 +165,7 @@ End-to-end implementation of a small programming language, written in pure Haske
 
 - Stack: Haskell
 
-### Trombiday — School project (2022)
+### Trombiday — School project (2023)
 
 A small mobile application featuring a customisable dashboard composed of different widgets based on your geolocation.
 

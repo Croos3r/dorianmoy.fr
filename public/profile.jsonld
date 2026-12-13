@@ -7,8 +7,8 @@
     "@type": "Person",
     "name": "Dorian Moy",
     "alternateName": "Crooser",
-    "jobTitle": "Fullstack Developer",
-    "description": "Junior French Fullstack Developer.",
+    "jobTitle": "Web Development Tools Engineer",
+    "description": "French Fullstack Developer, Web Development Tools Engineer at Balyo.",
     "url": "https://dorianmoy.fr/",
     "email": "mailto:contact@dorianmoy.fr",
     "image": "https://dorianmoy.fr/portrait.webp",
@@ -19,6 +19,10 @@
       "addressLocality": "Paris",
       "addressCountry": "FR"
     },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Balyo"
+    },
     "alumniOf": {
       "@type": "EducationalOrganization",
       "name": "Epitech"
@@ -26,7 +30,6 @@
     "knowsAbout": [
       "TypeScript",
       "Web3",
-      "Offensive Cybersecurity",
       "Fullstack Development"
     ],
     "hasOccupation": {

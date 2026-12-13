@@ -23,17 +23,17 @@
 	},
 	"hero": {
 		"greeting": "Bonjour, je m'appelle",
-		"role": "Développeur Fullstack Junior.",
-		"location": "Spécialisé sur les stacks TypeScript. Passionné de Web3 et de Cybersécurité.",
+		"role": "Développeur Fullstack.",
+		"location": "Spécialisé sur les stacks TypeScript. Passionné de Web3.",
 		"tag": {
-			"openToWork": "Stacks TypeScript",
-			"years": "Web3",
-			"learning": "Cybersécurité"
+			"stack": "Stacks TypeScript",
+			"web3": "Web3",
+			"tooling": "Outillage dev"
 		}
 	},
 	"about": {
 		"title": "À propos",
-		"p1": "Bonjour, je suis Dorian <strong>\"Crooser\"</strong> Moy, développeur Fullstack Junior, diplômé d'Epitech (Expert en Informatique et Systèmes d'Information, Master, août 2026) et ancien assistant pédagogique sur le campus parisien.",
+		"p1": "Bonjour, je suis Dorian <strong>\"Crooser\"</strong> Moy, développeur Fullstack. Je suis actuellement Web Development Tools Engineer chez <strong>Balyo</strong>, et je suis diplômé d'Epitech (Master, août 2026), où j'ai aussi été accompagnateur pédagogique.",
 		"p2": "Je suis principalement spécialisé sur les stacks <strong>basées sur TypeScript</strong> mais je peux aussi travailler avec C/C++, Python, Java et Rust.",
 		"p3": "Enfin, si vous ne me trouvez pas devant mon bureau, je suis probablement dans le festival EDM ou club le plus proche en train de danser le <strong>Hakken</strong>."
 	},

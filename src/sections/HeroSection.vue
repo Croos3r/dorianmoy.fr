@@ -26,13 +26,13 @@ const { t } = useI18n();
 		<RevealOnScroll :delay="200">
 			<div class="mt-8 flex flex-wrap gap-3">
 				<span class="font-mono text-[11px] font-medium leading-none tracking-wider text-gold">{{
-					t("hero.tag.openToWork")
+					t("hero.tag.stack")
 				}}</span>
 				<span class="font-mono text-[11px] font-medium leading-none tracking-wider text-amber">{{
-					t("hero.tag.years")
+					t("hero.tag.web3")
 				}}</span>
 				<span class="font-mono text-[11px] font-medium leading-none tracking-wider text-ink dark:text-cream">{{
-					t("hero.tag.learning")
+					t("hero.tag.tooling")
 				}}</span>
 			</div>
 		</RevealOnScroll>
