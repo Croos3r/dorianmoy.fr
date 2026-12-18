@@ -15,10 +15,15 @@ const props = withDefaults(
 // on entries that omit it), but here we only care about the common interface.
 const entry = computed<TechEntry>(() => TECH_REGISTRY[props.name]);
 const pad = computed(() => Math.max(3, Math.round(props.size * 0.16)));
-const url = computed(() =>
-	entry.value.slug ? `https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/${entry.value.slug}.svg` : "",
+const url = computed(
+	() =>
+		entry.value.icon ??
+		(entry.value.slug ? `https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/${entry.value.slug}.svg` : ""),
 );
 const fallbackMono = computed(() => entry.value.mono || props.name.replace(/[^A-Za-z0-9]/g, "").slice(0, 2) || "?");
+// Two-letter monograms use the base size; longer labels (e.g. "gRPC") shrink
+// so they still fit inside the tile.
+const monoFontSize = computed(() => Math.round(props.size * Math.min(0.42, 1.4 / fallbackMono.value.length)));
 
 // simple-icons occasionally renames or removes slugs between releases (we pin
 // v13); if the pinned slug 404s we fall back to the monogram tile. The probe
@@ -45,8 +50,8 @@ watchEffect(() => {
 	failed.value = url.value ? probeFailed(url.value).value : false;
 });
 
-// No icon slug, or a failed probe → render the monogram tile.
-const useMonogram = computed(() => !entry.value.slug || failed.value);
+// No icon source, or a failed probe → render the monogram tile.
+const useMonogram = computed(() => !url.value || failed.value);
 const monoBg = computed(() => "#" + entry.value.hex);
 const monoFg = computed(() => entry.value.fg || "#fff");
 </script>
@@ -83,7 +88,7 @@ const monoFg = computed(() => entry.value.fg || "#fff");
 			height: size + 'px',
 			background: monoBg,
 			color: monoFg,
-			fontSize: Math.round(size * 0.42) + 'px',
+			fontSize: monoFontSize + 'px',
 			lineHeight: 1,
 		}"
 	>
