@@ -114,7 +114,13 @@ export const PORTFOLIO = {
 			start: "2026-09",
 			stack: ["TypeScript", "Deno", "Hono", "React", "Postgres", "GitLab", "Rust"],
 		},
-		{ id: "epitech-ape", kind: "teaching", start: "2025-08", end: "2026-08", stack: [] },
+		{
+			id: "epitech-ape",
+			kind: "teaching",
+			start: "2025-08",
+			end: "2026-08",
+			stack: ["Excel", "C", "C++", "Haskell", "Python", "Rust", "Ghidra", "TypeScript", "Adonis", "React"],
+		},
 		{ id: "thales", kind: "internship", start: "2024-02", end: "2024-06", stack: ["React", "TypeScript"] },
 		{
 			id: "zozio",
