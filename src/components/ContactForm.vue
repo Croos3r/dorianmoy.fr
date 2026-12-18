@@ -2,18 +2,17 @@
 import { computed, reactive, ref } from "vue";
 import { useI18n } from "vue-i18n";
 import { PORTFOLIO } from "../lib/portfolio";
-import { validateContact } from "../lib/contactForm";
+import { CONTACT_ENDPOINT, contactErrorDetail, contactPayload, validateContact } from "../lib/contactForm";
 import TerminalIcon from "./TerminalIcon.vue";
 
 const { t } = useI18n();
 
 const form = reactive({ name: "", email: "", message: "" });
+// Honeypot: hidden from people, only bots fill it.
+const website = ref("");
 const touched = reactive<{ [k: string]: boolean }>({});
 const status = ref<"idle" | "sending" | "sent" | "error">("idle");
 const errorDetail = ref("");
-
-const API_ENDPOINT = "https://api.dorianmoy.fr/messages";
-const API_DOMAIN = "dorianmoy.fr";
 
 // Field error codes from the pure validator, translated for display.
 const fieldErrors = computed(() => validateContact(form));
@@ -30,26 +29,13 @@ const submit = async (e: Event) => {
 	status.value = "sending";
 	errorDetail.value = "";
 	try {
-		const res = await fetch(API_ENDPOINT, {
+		const res = await fetch(CONTACT_ENDPOINT, {
 			method: "POST",
 			headers: { "Content-Type": "application/json" },
-			body: JSON.stringify({
-				name: form.name.trim(),
-				mail: form.email.trim(),
-				message: form.message.trim(),
-				domain: API_DOMAIN,
-			}),
+			credentials: "omit",
+			body: JSON.stringify(contactPayload({ ...form, website: website.value })),
 		});
-		if (!res.ok) {
-			let detail = `${res.status} ${res.statusText}`.trim();
-			try {
-				const data = await res.json();
-				if (data?.message && typeof data.message === "string") detail = data.message;
-			} catch {
-				/* response body wasn't JSON — keep the status code as detail */
-			}
-			throw new Error(detail);
-		}
+		if (!res.ok) throw new Error(await contactErrorDetail(res));
 		status.value = "sent";
 	} catch (err) {
 		status.value = "error";
@@ -61,6 +47,7 @@ const reset = () => {
 	form.name = "";
 	form.email = "";
 	form.message = "";
+	website.value = "";
 	touched.name = touched.email = touched.message = false;
 	status.value = "idle";
 	errorDetail.value = "";
@@ -133,9 +120,13 @@ const onBlur = (k: string) => () => {
 	<form
 		v-else
 		novalidate
-		class="mt-8 flex max-w-[640px] flex-col gap-[18px] rounded-md border border-border bg-panel p-6"
+		class="relative mt-8 flex max-w-[640px] flex-col gap-[18px] rounded-md border border-border bg-panel p-6"
 		@submit="submit"
 	>
+		<div class="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
+			<label for="cf-website">website</label>
+			<input id="cf-website" v-model="website" type="text" name="website" tabindex="-1" autocomplete="off" />
+		</div>
 		<div v-for="k in ['name', 'email', 'message'] as const" :key="k">
 			<label
 				:for="`cf-${k}`"

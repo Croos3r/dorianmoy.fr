@@ -244,6 +244,7 @@
 		"required": "requis",
 		"invalidEmail": "email invalide",
 		"tooShort": "trop court",
+		"tooLong": "trop long",
 		"sending": "envoi…",
 		"ready": "prêt",
 		"chars": "{n} caractères",
